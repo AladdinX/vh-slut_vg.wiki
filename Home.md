@@ -7,8 +7,11 @@ Here are some rules play for better contributing from everyone :
 1. Any new Html page should follow the same structure in index.html 
     ( logo - navigation - content - footer )
 
-2. Color scheme is only two color Blue + Yellow. You can surly use any shades of tow colors.
+2. When you add HTML page , make sUre that you add it to the navigation.
 
-3. The picture should always have 0.6 Transparency.
+3. Color scheme is only two color Blue + Yellow. You can surly use any shades of these tow colors.
 
-if You have any question about the project, feel free to contact me on my e-mail alaa.aldroubi@gmail.com  
+4. The picture should always have 0.6 Transparency.
+
+if You have any question about the project, feel free to contact me on my e-mail alaa.aldroubi@gmail.com.
+
