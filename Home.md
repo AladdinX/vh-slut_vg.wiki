@@ -15,3 +15,9 @@ Here are some rules play for better contributing from everyone :
 
 if You have any question about the project, feel free to contact me on my e-mail alaa.aldroubi@gmail.com.
 
+## Languages :
+
+- Markdown
+- HTML
+- CSS
+
